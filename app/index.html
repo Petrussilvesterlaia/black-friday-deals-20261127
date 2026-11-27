@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Pencari Deal Black Friday 2026</title>
+<meta name="description" content="22 deal Black Friday dan Cyber Monday 2026 yang dicek harganya satu per satu, lengkap dengan sinyal jujur: harga terendah baru, diskon kuat, atau diskon biasa.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span class="brand-text">
+        <strong>Deal Beacon</strong>
+        <small>Pencari Deal Black Friday 2026</small>
+      </span>
+    </a>
+    <p class="masthead-note">Black Friday 27 Nov · Cyber Monday 30 Nov 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro" id="intro">
+    <h1>Deal yang benar-benar deal.</h1>
+    <p>Kami membaca harga setiap produk di tokonya pada <strong>27 Nov 2026, 14:00 WIB</strong>, lalu memberi sinyal jujur: <span class="tag tag-low">harga terendah baru</span>, <span class="tag tag-strong">diskon kuat</span>, atau <span class="tag tag-routine">diskon biasa</span>. Tidak ada harga karangan — setiap kartu menyebut sumbernya.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </section>
+
+  <section class="controls" id="controls" aria-label="Cari dan saring deal">
+    <div class="control-row">
+      <label class="search-box">
+        <span class="visually-hidden">Cari produk</span>
+        <input id="q" type="search" placeholder="Cari produk, mis. AirPods, OLED, Dyson…" autocomplete="off">
+      </label>
+      <label class="field">Kategori
+        <select id="cat"></select>
+      </label>
+      <label class="field">Toko
+        <select id="store"></select>
+      </label>
+      <label class="field">Diskon min.
+        <select id="minoff">
+          <option value="0">Semua</option>
+          <option value="20">20% ke atas</option>
+          <option value="30">30% ke atas</option>
+          <option value="40">40% ke atas</option>
+          <option value="50">50% ke atas</option>
+        </select>
+      </label>
+      <label class="field">Urutkan
+        <select id="sort">
+          <option value="score">Skor deal tertinggi</option>
+          <option value="pct">Diskon terbesar</option>
+          <option value="save">Hemat terbesar ($)</option>
+          <option value="price">Harga termurah</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+  </section>
+
+  <section id="view" aria-live="polite"></section>
+
+  <footer class="foot">
+    <h2>Cara kami memeriksa harga</h2>
+    <p>Setiap harga dibaca pada 27 Nov 2026 dari halaman produk toko itu sendiri (Amazon, Best Buy, Walmart) atau dari sumber deal yang menyebut toko dan harganya — nama sumbernya tercantum di tiap kartu. Persentase diskon dihitung dari harga sale dan harga biasa yang ditampilkan, jadi angkanya selalu cocok. Sinyal “harga terendah baru” berarti pelacak harga atau media deal mencatat harga ini sebagai yang terendah yang pernah ada; “diskon biasa” berarti potongannya kecil atau produknya jarang diskon. Harga bisa berubah — cek di toko sebelum membeli.</p>
+    <p class="foot-small">Deal Beacon adalah situs independen, bukan bagian dari Amazon, Best Buy, Walmart, atau merek mana pun. Tautan “Lihat di toko” membuka halaman produk di toko tersebut.</p>
+  </footer>
+</main>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
